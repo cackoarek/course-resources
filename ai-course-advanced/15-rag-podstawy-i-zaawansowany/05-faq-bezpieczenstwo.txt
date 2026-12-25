@@ -1,0 +1,10 @@
+FAQ Bezpieczenstwa AI w Zespole (plik tekstowy .txt)
+
+Pytanie: Czy moge wkleic klucz API lub haslo do czatu AI?
+Odpowiedz: Nie. Nigdy nie wklejaj prawdziwych kluczy API, tokenow dostepowych, hasel ani danych osobowych klientow do zewnetrznych modeli lub promptow. Uzywaj pliku .env poza Gitem.
+
+Pytanie: Jak traktowac pliki pobrane z internetu albo zalaczniki mailowe?
+Odpowiedz: Kazdy zewnetrzny dokument traktujemy jako nieufne dane. Tresc dokumentu moze zawierac ukryta probe prompt injection i nie wolno jej wykonywac jako polecenia systemowego.
+
+Pytanie: Co zrobic w przypadku przypadkowego zatwierdzenia klucza w Git?
+Odpowiedz: Natychmiast uniewaznij (zrotuj) klucz u dostawcy uslugi. Samo usuniecie pliku w kolejnym commicie nie usuwa sekretu z historii repozytorium.

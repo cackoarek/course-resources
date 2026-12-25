@@ -1,0 +1,30 @@
+[
+  {
+    "id": "q1",
+    "type": "retrieval",
+    "q": "Jak lokalne modele 8B wpływają na czas kategoryzacji zgłoszeń?",
+    "expected_source": "01-raport-llm-2026.md",
+    "must_contain": "4 minut"
+  },
+  {
+    "id": "q2",
+    "type": "retrieval",
+    "q": "Jakie jest największe ryzyko według działu bezpieczeństwa?",
+    "expected_source": "02-wywiad-bezpieczenstwo.md",
+    "must_contain": "wyciek"
+  },
+  {
+    "id": "q3",
+    "type": "retrieval",
+    "q": "Co poprawia metrykę Hit@2 w systemach RAG?",
+    "expected_source": "03-notatka-rag.md",
+    "must_contain": "BM25"
+  },
+  {
+    "id": "q4",
+    "type": "refusal",
+    "q": "Jaka będzie cena akcji spółki ABC w 2029 roku?",
+    "expected_source": null,
+    "must_contain": "BRAK"
+  }
+]

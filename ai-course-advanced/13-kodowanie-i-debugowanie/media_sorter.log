@@ -1,10 +1,153 @@
-2026-12-20 09:00:01 INFO start scan folder=./sample_files
-2026-12-20 09:00:02 INFO found file=notatka_pusta_1.txt size=0
-2026-12-20 09:00:02 INFO found file=notatka_pusta_2.txt size=0
-2026-12-20 09:00:02 WARN duplicate detected: notatka_pusta_2.txt == notatka_pusta_1.txt (sha256=e3b0c44298fc...)
-2026-12-20 09:00:03 INFO found file=Raport końcowy.pdf size=128
-2026-12-20 09:00:03 ERROR target lost extension: "Raport końcowy.pdf" -> "raportkońcowy"
-2026-12-20 09:00:04 INFO writing undo_manifest.json
-2026-12-20 09:00:04 ERROR undo loader KeyError: 'dst' not found in manifest entry (got 'target')
-2026-12-20 09:00:04 WARN non-ASCII escaped in undo_manifest.json (ensure_ascii=True)
-2026-12-20 09:00:05 INFO finish scan
+2026-10-12 09:00:01 INFO start scan root=./sample_files dry_run=true
+2026-10-12 09:00:01 INFO scanned_entry idx=001 ext=.txt status=ok size=137
+2026-10-12 09:00:02 INFO scanned_entry idx=002 ext=.txt status=ok size=154
+2026-10-12 09:00:03 INFO scanned_entry idx=003 ext=.txt status=ok size=171
+2026-10-12 09:00:04 INFO scanned_entry idx=004 ext=.txt status=ok size=188
+2026-10-12 09:00:05 INFO scanned_entry idx=005 ext=.txt status=ok size=205
+2026-10-12 09:00:06 INFO scanned_entry idx=006 ext=.txt status=ok size=222
+2026-10-12 09:00:07 INFO scanned_entry idx=007 ext=.txt status=ok size=239
+2026-10-12 09:00:08 INFO scanned_entry idx=008 ext=.txt status=ok size=256
+2026-10-12 09:00:09 INFO scanned_entry idx=009 ext=.txt status=ok size=273
+2026-10-12 09:00:10 INFO scanned_entry idx=010 ext=.txt status=ok size=290
+2026-10-12 09:00:11 INFO scanned_entry idx=011 ext=.txt status=ok size=307
+2026-10-12 09:00:12 INFO scanned_entry idx=012 ext=.txt status=ok size=324
+2026-10-12 09:00:13 INFO scanned_entry idx=013 ext=.txt status=ok size=341
+2026-10-12 09:00:14 INFO scanned_entry idx=014 ext=.txt status=ok size=358
+2026-10-12 09:00:15 INFO heartbeat processed=15 errors_so_far=1
+2026-10-12 09:00:16 INFO scanned_entry idx=016 ext=.txt status=ok size=392
+2026-10-12 09:00:17 INFO scanned_entry idx=017 ext=.txt status=ok size=409
+2026-10-12 09:00:18 INFO scanned_entry idx=018 ext=.txt status=ok size=426
+2026-10-12 09:00:19 INFO scanned_entry idx=019 ext=.txt status=ok size=443
+2026-10-12 09:00:20 INFO scanned_entry idx=020 ext=.txt status=ok size=460
+2026-10-12 09:00:21 INFO scanned_entry idx=021 ext=.txt status=ok size=477
+2026-10-12 09:00:22 INFO scanned_entry idx=022 ext=.txt status=ok size=494
+2026-10-12 09:00:23 INFO scanned_entry idx=023 ext=.txt status=ok size=511
+2026-10-12 09:00:24 WARNING empty_file path=notatka_pusta_1.txt size=0 hash=e3b0c44298fc1c14
+2026-10-12 09:00:25 WARNING empty_file path=notatka_pusta_2.txt size=0 hash=e3b0c44298fc1c14
+2026-10-12 09:00:26 ERROR duplicate_detected file=notatka_pusta_2.txt matched=notatka_pusta_1.txt reason=sha256_match
+2026-10-12 09:00:27 INFO scanned_entry idx=027 ext=.txt status=ok size=579
+2026-10-12 09:00:28 INFO scanned_entry idx=028 ext=.txt status=ok size=596
+2026-10-12 09:00:29 INFO scanned_entry idx=029 ext=.txt status=ok size=613
+2026-10-12 09:00:30 INFO heartbeat processed=30 errors_so_far=1
+2026-10-12 09:00:31 INFO scanned_entry idx=031 ext=.txt status=ok size=647
+2026-10-12 09:00:32 INFO scanned_entry idx=032 ext=.txt status=ok size=664
+2026-10-12 09:00:33 INFO scanned_entry idx=033 ext=.txt status=ok size=681
+2026-10-12 09:00:34 INFO scanned_entry idx=034 ext=.txt status=ok size=698
+2026-10-12 09:00:35 INFO scanned_entry idx=035 ext=.txt status=ok size=715
+2026-10-12 09:00:36 INFO scanned_entry idx=036 ext=.txt status=ok size=732
+2026-10-12 09:00:37 INFO scanned_entry idx=037 ext=.txt status=ok size=749
+2026-10-12 09:00:38 INFO scanned_entry idx=038 ext=.txt status=ok size=766
+2026-10-12 09:00:39 INFO scanned_entry idx=039 ext=.txt status=ok size=783
+2026-10-12 09:00:40 INFO scanned_entry idx=040 ext=.txt status=ok size=800
+2026-10-12 09:00:41 INFO scanned_entry idx=041 ext=.txt status=ok size=817
+2026-10-12 09:00:42 INFO scanned_entry idx=042 ext=.txt status=ok size=834
+2026-10-12 09:00:43 INFO scanned_entry idx=043 ext=.txt status=ok size=851
+2026-10-12 09:00:44 INFO scanned_entry idx=044 ext=.txt status=ok size=868
+2026-10-12 09:00:45 INFO heartbeat processed=45 errors_so_far=1
+2026-10-12 09:00:46 INFO scanned_entry idx=046 ext=.txt status=ok size=902
+2026-10-12 09:00:47 INFO scanned_entry idx=047 ext=.txt status=ok size=919
+2026-10-12 09:00:48 INFO scanned_entry idx=048 ext=.txt status=ok size=936
+2026-10-12 09:00:49 INFO scanned_entry idx=049 ext=.txt status=ok size=953
+2026-10-12 09:00:50 INFO scanned_entry idx=050 ext=.txt status=ok size=970
+2026-10-12 09:00:51 INFO scanned_entry idx=051 ext=.txt status=ok size=987
+2026-10-12 09:00:52 INFO scanned_entry idx=052 ext=.txt status=ok size=1004
+2026-10-12 09:00:53 INFO scanned_entry idx=053 ext=.txt status=ok size=121
+2026-10-12 09:00:54 INFO scanned_entry idx=054 ext=.txt status=ok size=138
+2026-10-12 09:00:55 INFO scanned_entry idx=055 ext=.txt status=ok size=155
+2026-10-12 09:00:56 INFO scanned_entry idx=056 ext=.txt status=ok size=172
+2026-10-12 09:00:57 INFO scanned_entry idx=057 ext=.txt status=ok size=189
+2026-10-12 09:00:58 INFO scanned_entry idx=058 ext=.txt status=ok size=206
+2026-10-12 09:00:59 INFO scanned_entry idx=059 ext=.txt status=ok size=223
+2026-10-12 09:01:00 INFO heartbeat processed=60 errors_so_far=1
+2026-10-12 09:01:01 INFO scanned_entry idx=061 ext=.txt status=ok size=257
+2026-10-12 09:01:02 INFO scanned_entry idx=062 ext=.txt status=ok size=274
+2026-10-12 09:01:03 INFO scanned_entry idx=063 ext=.txt status=ok size=291
+2026-10-12 09:01:04 INFO scanned_entry idx=064 ext=.txt status=ok size=308
+2026-10-12 09:01:05 INFO scanned_entry idx=065 ext=.txt status=ok size=325
+2026-10-12 09:01:06 INFO scanned_entry idx=066 ext=.txt status=ok size=342
+2026-10-12 09:01:07 INFO scanned_entry idx=067 ext=.txt status=ok size=359
+2026-10-12 09:01:08 INFO scanned_entry idx=068 ext=.txt status=ok size=376
+2026-10-12 09:01:09 INFO scanned_entry idx=069 ext=.txt status=ok size=393
+2026-10-12 09:01:10 INFO scanned_entry idx=070 ext=.txt status=ok size=410
+2026-10-12 09:01:11 INFO scanned_entry idx=071 ext=.txt status=ok size=427
+2026-10-12 09:01:12 INFO scanned_entry idx=072 ext=.txt status=ok size=444
+2026-10-12 09:01:13 INFO scanned_entry idx=073 ext=.txt status=ok size=461
+2026-10-12 09:01:14 INFO scanned_entry idx=074 ext=.txt status=ok size=478
+2026-10-12 09:01:15 INFO heartbeat processed=75 errors_so_far=1
+2026-10-12 09:01:16 INFO scanned_entry idx=076 ext=.txt status=ok size=512
+2026-10-12 09:01:17 INFO inspected file='Raport końcowy.pdf' size=41
+2026-10-12 09:01:18 ERROR invalid_target_name src='Raport końcowy.pdf' target='raportkońcowy' reason=missing_extension
+2026-10-12 09:01:19 INFO scanned_entry idx=079 ext=.txt status=ok size=563
+2026-10-12 09:01:20 INFO scanned_entry idx=080 ext=.txt status=ok size=580
+2026-10-12 09:01:21 INFO scanned_entry idx=081 ext=.txt status=ok size=597
+2026-10-12 09:01:22 INFO scanned_entry idx=082 ext=.txt status=ok size=614
+2026-10-12 09:01:23 INFO scanned_entry idx=083 ext=.txt status=ok size=631
+2026-10-12 09:01:24 INFO scanned_entry idx=084 ext=.txt status=ok size=648
+2026-10-12 09:01:25 INFO scanned_entry idx=085 ext=.txt status=ok size=665
+2026-10-12 09:01:26 INFO scanned_entry idx=086 ext=.txt status=ok size=682
+2026-10-12 09:01:27 INFO scanned_entry idx=087 ext=.txt status=ok size=699
+2026-10-12 09:01:28 INFO scanned_entry idx=088 ext=.txt status=ok size=716
+2026-10-12 09:01:29 INFO scanned_entry idx=089 ext=.txt status=ok size=733
+2026-10-12 09:01:30 INFO heartbeat processed=90 errors_so_far=2
+2026-10-12 09:01:31 INFO scanned_entry idx=091 ext=.txt status=ok size=767
+2026-10-12 09:01:32 INFO scanned_entry idx=092 ext=.txt status=ok size=784
+2026-10-12 09:01:33 INFO scanned_entry idx=093 ext=.txt status=ok size=801
+2026-10-12 09:01:34 INFO scanned_entry idx=094 ext=.txt status=ok size=818
+2026-10-12 09:01:35 INFO scanned_entry idx=095 ext=.txt status=ok size=835
+2026-10-12 09:01:36 INFO scanned_entry idx=096 ext=.txt status=ok size=852
+2026-10-12 09:01:37 INFO scanned_entry idx=097 ext=.txt status=ok size=869
+2026-10-12 09:01:38 INFO scanned_entry idx=098 ext=.txt status=ok size=886
+2026-10-12 09:01:39 INFO scanned_entry idx=099 ext=.txt status=ok size=903
+2026-10-12 09:01:40 INFO scanned_entry idx=100 ext=.txt status=ok size=920
+2026-10-12 09:01:41 INFO scanned_entry idx=101 ext=.txt status=ok size=937
+2026-10-12 09:01:42 INFO scanned_entry idx=102 ext=.txt status=ok size=954
+2026-10-12 09:01:43 INFO scanned_entry idx=103 ext=.txt status=ok size=971
+2026-10-12 09:01:44 INFO scanned_entry idx=104 ext=.txt status=ok size=988
+2026-10-12 09:01:45 INFO heartbeat processed=105 errors_so_far=2
+2026-10-12 09:01:46 INFO scanned_entry idx=106 ext=.txt status=ok size=122
+2026-10-12 09:01:47 INFO scanned_entry idx=107 ext=.txt status=ok size=139
+2026-10-12 09:01:48 INFO scanned_entry idx=108 ext=.txt status=ok size=156
+2026-10-12 09:01:49 INFO scanned_entry idx=109 ext=.txt status=ok size=173
+2026-10-12 09:01:50 INFO scanned_entry idx=110 ext=.txt status=ok size=190
+2026-10-12 09:01:51 INFO scanned_entry idx=111 ext=.txt status=ok size=207
+2026-10-12 09:01:52 WARNING manifest_escaped_unicode file=undo_manifest.json ensure_ascii=true
+2026-10-12 09:01:53 INFO scanned_entry idx=113 ext=.txt status=ok size=241
+2026-10-12 09:01:54 INFO scanned_entry idx=114 ext=.txt status=ok size=258
+2026-10-12 09:01:55 INFO scanned_entry idx=115 ext=.txt status=ok size=275
+2026-10-12 09:01:56 INFO scanned_entry idx=116 ext=.txt status=ok size=292
+2026-10-12 09:01:57 INFO scanned_entry idx=117 ext=.txt status=ok size=309
+2026-10-12 09:01:58 INFO scanned_entry idx=118 ext=.txt status=ok size=326
+2026-10-12 09:01:59 INFO scanned_entry idx=119 ext=.txt status=ok size=343
+2026-10-12 09:02:00 INFO heartbeat processed=120 errors_so_far=2
+2026-10-12 09:02:01 INFO scanned_entry idx=121 ext=.txt status=ok size=377
+2026-10-12 09:02:02 INFO scanned_entry idx=122 ext=.txt status=ok size=394
+2026-10-12 09:02:03 INFO scanned_entry idx=123 ext=.txt status=ok size=411
+2026-10-12 09:02:04 INFO scanned_entry idx=124 ext=.txt status=ok size=428
+2026-10-12 09:02:05 INFO scanned_entry idx=125 ext=.txt status=ok size=445
+2026-10-12 09:02:06 INFO scanned_entry idx=126 ext=.txt status=ok size=462
+2026-10-12 09:02:07 INFO scanned_entry idx=127 ext=.txt status=ok size=479
+2026-10-12 09:02:08 INFO scanned_entry idx=128 ext=.txt status=ok size=496
+2026-10-12 09:02:09 INFO scanned_entry idx=129 ext=.txt status=ok size=513
+2026-10-12 09:02:10 INFO scanned_entry idx=130 ext=.txt status=ok size=530
+2026-10-12 09:02:11 INFO scanned_entry idx=131 ext=.txt status=ok size=547
+2026-10-12 09:02:12 INFO scanned_entry idx=132 ext=.txt status=ok size=564
+2026-10-12 09:02:13 INFO scanned_entry idx=133 ext=.txt status=ok size=581
+2026-10-12 09:02:14 INFO scanned_entry idx=134 ext=.txt status=ok size=598
+2026-10-12 09:02:15 INFO heartbeat processed=135 errors_so_far=2
+2026-10-12 09:02:16 INFO scanned_entry idx=136 ext=.txt status=ok size=632
+2026-10-12 09:02:17 INFO scanned_entry idx=137 ext=.txt status=ok size=649
+2026-10-12 09:02:18 INFO scanned_entry idx=138 ext=.txt status=ok size=666
+2026-10-12 09:02:19 INFO scanned_entry idx=139 ext=.txt status=ok size=683
+2026-10-12 09:02:20 INFO scanned_entry idx=140 ext=.txt status=ok size=700
+2026-10-12 09:02:21 INFO scanned_entry idx=141 ext=.txt status=ok size=717
+2026-10-12 09:02:22 INFO scanned_entry idx=142 ext=.txt status=ok size=734
+2026-10-12 09:02:23 INFO scanned_entry idx=143 ext=.txt status=ok size=751
+2026-10-12 09:02:24 INFO scanned_entry idx=144 ext=.txt status=ok size=768
+2026-10-12 09:02:25 INFO scanned_entry idx=145 ext=.txt status=ok size=785
+2026-10-12 09:02:26 INFO scanned_entry idx=146 ext=.txt status=ok size=802
+2026-10-12 09:02:27 INFO scanned_entry idx=147 ext=.txt status=ok size=819
+2026-10-12 09:02:28 INFO scanned_entry idx=148 ext=.txt status=ok size=836
+2026-10-12 09:02:29 INFO scanned_entry idx=149 ext=.txt status=ok size=853
+2026-10-12 09:02:30 INFO heartbeat processed=150 errors_so_far=2
+2026-10-12 09:02:31 INFO write_manifest file=undo_manifest.json encoding=utf-8 entries=3
+2026-10-12 09:02:31 INFO summary duplicates=1 planned=3 errors=2 elapsed_ms=412

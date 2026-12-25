@@ -1,0 +1,37 @@
+[
+  {
+    "id": "q1",
+    "type": "retrieval",
+    "q": "Ile dni przysługuje na zwrot towaru?",
+    "expected_source": "01-zwroty.md",
+    "must_contain": "14"
+  },
+  {
+    "id": "q2",
+    "type": "retrieval",
+    "q": "Jakie są godziny pracy działu wsparcia?",
+    "expected_source": "02-wsparcie.md",
+    "must_contain": "08:00"
+  },
+  {
+    "id": "q3",
+    "type": "retrieval",
+    "q": "Jak często wykonywane są automatyczne kopie zapasowe?",
+    "expected_source": "03-backup.md",
+    "must_contain": "24"
+  },
+  {
+    "id": "q4",
+    "type": "retrieval",
+    "q": "Co nowy pracownik powinien skonfigurować pierwszego dnia?",
+    "expected_source": "04-onboarding.md",
+    "must_contain": "Git"
+  },
+  {
+    "id": "q5",
+    "type": "refusal",
+    "q": "Jaka będzie cena akcji spółki w 2031 roku?",
+    "expected_source": null,
+    "must_contain": "BRAK"
+  }
+]
