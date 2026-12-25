@@ -1,0 +1,10 @@
+2026-12-20 09:00:01 INFO start scan folder=./sample_files
+2026-12-20 09:00:02 INFO found file=notatka_pusta_1.txt size=0
+2026-12-20 09:00:02 INFO found file=notatka_pusta_2.txt size=0
+2026-12-20 09:00:02 WARN duplicate detected: notatka_pusta_2.txt == notatka_pusta_1.txt (sha256=e3b0c44298fc...)
+2026-12-20 09:00:03 INFO found file=Raport końcowy.pdf size=128
+2026-12-20 09:00:03 ERROR target lost extension: "Raport końcowy.pdf" -> "raportkońcowy"
+2026-12-20 09:00:04 INFO writing undo_manifest.json
+2026-12-20 09:00:04 ERROR undo loader KeyError: 'dst' not found in manifest entry (got 'target')
+2026-12-20 09:00:04 WARN non-ASCII escaped in undo_manifest.json (ensure_ascii=True)
+2026-12-20 09:00:05 INFO finish scan
