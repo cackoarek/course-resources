@@ -1,0 +1,20 @@
+{
+  "type": "record",
+  "namespace": "pl.demo.platnosci",
+  "name": "Platnosc",
+  "doc": "Zdarzenie autoryzacji płatności kartowej (kwota jako decimal — bez float/double).",
+  "fields": [
+    { "name": "id", "type": "long" },
+    { "name": "user_id", "type": "string" },
+    {
+      "name": "kwota",
+      "type": {
+        "type": "bytes",
+        "logicalType": "decimal",
+        "precision": 12,
+        "scale": 2
+      }
+    },
+    { "name": "waluta", "type": "string", "default": "PLN" }
+  ]
+}
